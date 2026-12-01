@@ -13,4 +13,4 @@ Run locally:
     pip install -r requirements.txt
     streamlit run app.py
 
-Tests: `python tests/test_flow.py`
+Tests: `python test_flow.py`

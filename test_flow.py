@@ -3,7 +3,7 @@ import re
 from pathlib import Path
 from streamlit.testing.v1 import AppTest
 
-APP = str(Path(__file__).resolve().parent.parent / "app.py")
+APP = str(Path(__file__).resolve().parent / "app.py")
 
 
 def new():
